@@ -1,0 +1,8 @@
+aiohttp
+PyJWT
+bcrypt
+asyncpg
+python-dotenv
+openpyxl
+pdfkit
+lxml
